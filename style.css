@@ -95,3 +95,8 @@ del,strong{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
 .cta:is(:hover,:focus-visible) span{transform:translateX(7px)}
 .cta:active,.hero-order:active{transform:scale(.96);transition-duration:.09s}
 @media(prefers-reduced-motion:reduce){.hero-order,.hero-order span,.cta,.cta span{transition:none!important}.hero-order:is(:hover,:focus-visible,:active),.cta:is(:hover,:focus-visible,:active),.cta:is(:hover,:focus-visible) span{transform:none}}
+.hero-order span,.cta{font-family:var(--serif);font-weight:700;letter-spacing:normal}
+.hero-order span{padding-left:0;font-size:clamp(18px,3.25cqw,34px)}
+.cta span{font-family:Montserrat,Arial,sans-serif}
+@media(max-width:720px){.hero-order span,.cta{font-size:clamp(18px,5.25vw,26px)}.cta{line-height:1.07;padding-block:14px}}
+.cta{-webkit-text-stroke:.022em currentColor}.cta span{-webkit-text-stroke:0}
